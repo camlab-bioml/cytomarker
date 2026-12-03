@@ -15,6 +15,8 @@ Cytomarker enables iterative design of antibody panels using single-cell atlases
 * Identify marker redundancy and suggest substitutions
 * Links to antibody databases to filter by application and find clone IDs
 
+:page_facing_up: [**Read the paper now in Cell Reports Methods**](https://www.cell.com/cell-reports-methods/fulltext/S2667-2375(26)00375-9)
+
 ## Get started
 
 :desktop_computer: [Launch Cytomarker](https://camlab.shinyapps.io/cytomarker/)
